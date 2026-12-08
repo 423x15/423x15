@@ -11,7 +11,7 @@ Robot control implemented from the official manual, flow-synchronised toolpaths,
 
 ## Experience
 
-- **Thales** (6-month internship): sole developer of a multi-agent assistant for technical support requests, with source citations and a regression test set.
+- **Thales** (6-month internship): developed the prototype of a multi-agent assistant for technical support requests, with source citations and a regression test set. The conversion of the navigation data into a database was not my work.
 - **ViscoTec America** (Atlanta): sales tooling and automation, still in use two years later.
 
 ## Stack
