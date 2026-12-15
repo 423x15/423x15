@@ -7,7 +7,7 @@ Looking for a final-year internship in **Applied AI** from August 2027. Exchange
 ## Featured project
 
 **VFR Robot** — a web app (FastAPI + JavaScript) that drives a dispensing robot and a ViscoTec dispenser from a tablet.
-Robot control implemented from the official manual, flow-synchronised toolpaths, layered safety, 900+ tests with hardware simulators. Robot, dispenser and original web app validated on real hardware; the new front end is still to be verified. Built with an AI coding assistant (Claude Code).
+Robot control implemented from the official manual, flow-synchronised toolpaths, layered safety, 900+ tests with hardware simulators. Robot, dispenser and web app validated on real hardware, including recipes created by an AI assistant through an MCP server. Built with an AI coding assistant (Claude Code).
 
 ## Experience
 
