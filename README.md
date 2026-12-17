@@ -2,12 +2,12 @@
 
 Engineering and management student (Mines Saint-Étienne / emlyon). I like starting from a real problem, designing the architecture and shipping something people use.
 
-Looking for a final-year internship in **Applied AI** from August 2027. Exchange semester at Sogang University (Seoul), spring 2027.
+Looking for a final-year internship in **Applied AI** from July 2027. Exchange semester at Sogang University (Seoul), spring 2027.
 
 ## Featured project
 
 **VFR Robot** — a web app (FastAPI + JavaScript) that drives a dispensing robot and a ViscoTec dispenser from a tablet.
-Robot control implemented from the official manual, flow-synchronised toolpaths, layered safety, 900+ tests with hardware simulators. Robot, dispenser and web app validated on real hardware, including recipes created by an AI assistant through an MCP server. Built with an AI coding assistant (Claude Code).
+Robot control implemented from the official manual, flow-synchronised toolpaths, layered safety, 900+ tests with hardware simulators. Robot, dispenser and web app validated on real hardware, including recipes created by an AI assistant through an MCP server.
 
 [Code on GitHub](https://github.com/423x15/VFR_Robot) · [1-minute demo video](https://youtu.be/HrNVhgp2424)
 
